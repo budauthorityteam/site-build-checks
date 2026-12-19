@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/vj-old", "destination": "/about", "permanent": true },
+    { "source": "/vj-hop/:slug", "destination": "/a", "permanent": true }
+  ]
+}

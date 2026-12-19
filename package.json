@@ -1,0 +1,12 @@
+{
+  "name": "site-build-checks",
+  "version": "0.1.1",
+  "description": "Post-build site checks: empty-alt content images (FAIL), redirect chains over one hop (FAIL), pages with fewer than 3 internal links in (WARN). Zero dependencies.",
+  "type": "module",
+  "bin": { "site-build-checks": "bin/site-build-checks.mjs" },
+  "files": ["bin", "lib", "README.md"],
+  "engines": { "node": ">=18.17" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "license": "UNLICENSED",
+  "private": true
+}

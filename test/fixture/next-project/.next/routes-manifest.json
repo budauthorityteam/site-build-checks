@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "redirects": [
+    { "source": "/:path+/", "destination": "/:path+", "statusCode": 308, "internal": true, "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$" },
+    { "source": "/a", "destination": "/b", "statusCode": 308, "regex": "^/a$" },
+    { "source": "/b", "destination": "/c", "statusCode": 308, "regex": "^/b$" },
+    { "source": "/old-single", "destination": "/about", "statusCode": 308, "regex": "^/old-single$" },
+    { "source": "/legacy", "destination": "/about", "statusCode": 308, "regex": "^/legacy$" },
+    { "source": "/feed/:slug", "destination": "/blog/post", "statusCode": 308, "regex": "^/feed/([^/]+)$" }
+  ]
+}
